@@ -21,7 +21,7 @@ Quick starting guide for new extension devs:
 - Run `npm run dev` to compile your extension from `main.ts` to `dist/main.cjs` and generate `manifest.json` from the metadata in code. Do not edit the generated manifest by hand.
 - Make changes to `main.ts` (or create new `.ts` files). Those changes should be automatically compiled into `dist/main.cjs`.
 - Reload Azot to load the new version of your extension.
-- For updates to the Azot API run `npm i azot@alpha` in the command line under your repo folder.
+- For updates to the Azot API run `npm i -D azot@latest` in the command line under your repo folder.
 - For testing we use `vitest` by default. Run `npm test` to run the test suite in `main.test.ts`.
 
 ## Releasing new releases
