@@ -10,10 +10,8 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
-test('packs the Bitmovin provider metadata into a v3 manifest', () => {
+test('packs the Bitmovin provider metadata into the manifest', () => {
   expect(packedManifest(extension)).toEqual({
-    manifestVersion: 1,
-    apiVersion: 3,
     title: 'Azot Extension Example',
     icon: 'https://bitmovin.com/wp-content/uploads/2023/11/bitmovin_favicon.svg',
     modules: {

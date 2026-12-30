@@ -35,14 +35,14 @@
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
-    "azot": "^5.0.0-alpha.88",
+    "azot": "^5.0.0",
     "oxfmt": "^0.75.0",
     "oxlint": "^1.90.0",
     "typescript": "^6.0.3",
     "vitest": "^5.0.5"
   },
   "engines": {
-    "azot": ">=5.0.0-alpha.88",
+    "azot": ">=5.0.0",
     "node": ">=24.22.1"
   }
 }
